@@ -1,0 +1,5 @@
+<svg width="120" height="120" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c7a27a"/><stop offset="1" stop-color="#e7d5bf"/></linearGradient></defs>
+<rect rx="24" width="120" height="120" fill="url(#g)"/>
+<text x="60" y="70" text-anchor="middle" font-family="ui-sans-serif,system-ui" font-size="56" fill="white">O</text>
+</svg>

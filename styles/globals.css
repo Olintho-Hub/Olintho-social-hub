@@ -1,0 +1,18 @@
+@import "tailwindcss";
+@reference "tailwindcss";
+
+:root{
+  --bg:#faf7f3; --card:#ffffff; --ink:#1f1f1f; --line:#e9e2da;
+  --brand:#c7a27a; --brand2:#e7d5bf;
+}
+html,body,#__next{height:100%}
+body{background:linear-gradient(180deg,var(--bg),#fff); color:var(--ink);}
+
+.card{ @apply bg-white border border-[var(--line)] rounded-2xl p-4 shadow; }
+.btn{ @apply inline-flex items-center gap-2 rounded-xl px-3 py-2 border; }
+.btn-primary{ @apply bg-[var(--brand)] text-white border-[var(--brand)]; }
+.btn-ghost{ @apply bg-white border-[var(--line)] text-[var(--ink)]; }
+.pill{ @apply inline-block text-xs rounded-full border border-[var(--brand)] bg-[var(--brand2)] px-2 py-0.5 mt-1; }
+.input{ @apply w-full border border-[var(--line)] rounded-2xl px-3 py-2 bg-white; }
+.label{ @apply text-sm text-gray-600; }
+nav .active{ @apply border-[var(--brand)] bg-[var(--brand2)]; }
