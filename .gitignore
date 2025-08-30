@@ -42,3 +42,4 @@ next-env.d.ts
 node_modules\n.next\n.env\n.env.*\n.DS_Store
 node_modules\n.next\n.env.*\n.DS_Store
 node_modules\n.next\n.env\n.env.*\n.DS_Store
+node_modules\n.next\n.env.*\n.DS_Store
